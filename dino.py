@@ -43,6 +43,8 @@ class Dino:
             self.velocidade_y = 0
             self.no_chao = True
 
+    # funciona no sistema "canto superior esquerdo e canto inferior direito" do objeto
+    # ou seja, x1 = onde começa o objeto, y1 = altura, x2 = largura, y2 = pé do objeto
     def obter_coordenadas(self):
         x1 = self.x
         y1 = self.y - self.altura # calcula a altura do personagem
